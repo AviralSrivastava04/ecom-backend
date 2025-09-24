@@ -1,0 +1,6 @@
+INSERT INTO product(name, desc, brand, price, category, release_date, available, quantity) VALUES
+('Slim Fit Short Kurta for Men and Boys', 'Elevate Your Style with Versatile Elegance! Introducing the Apektra Mens Cotton Blend Kurta Shirt Pack of 1 in a sophisticated solid pattern.', 'Apektra', 2499, 'Men', '2024-01-15', true, 50),
+('Slim Fit Short Kurta for Men and Boys', 'Elevate Your Style with Versatile Elegance! Introducing the Apektra Mens Cotton Blend Kurta Shirt Pack of 1 in a sophisticated solid pattern.', 'Apektra', 2499, 'Men', '2024-01-15', true, 50),
+('Slim Fit Short Kurta for Men and Boys', 'Elevate Your Style with Versatile Elegance! Introducing the Apektra Mens Cotton Blend Kurta Shirt Pack of 1 in a sophisticated solid pattern.', 'Apektra', 2499, 'Men', '2024-01-15', true, 50),
+('Slim Fit Short Kurta for Men and Boys', 'Elevate Your Style with Versatile Elegance! Introducing the Apektra Mens Cotton Blend Kurta Shirt Pack of 1 in a sophisticated solid pattern.', 'Apektra', 2499, 'Men', '2024-01-15', true, 50),
+('Slim Fit Short Kurta for Men and Boys', 'Elevate Your Style with Versatile Elegance! Introducing the Apektra Mens Cotton Blend Kurta Shirt Pack of 1 in a sophisticated solid pattern.', 'Apektra', 2499, 'Men', '2024-01-15', true, 50);
